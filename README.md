@@ -4,9 +4,9 @@
 
 [Download the plugin ZIP](https://github.com/mhageeratl-lab/mhageer-publisher/archive/refs/heads/main.zip) · [Report a problem or share a field test](https://github.com/mhageeratl-lab/mhageer-publisher/issues/new)
 
-## Try the beta in five minutes
+## Try Mhageer Publisher in five minutes
 
-Version 0.2.0 targets WordPress 6.3+ and PHP 7.4+. Start on a staging site. The ZIP tracks the current main branch.
+Version 0.2.2 targets WordPress 6.3+ and PHP 7.4+. Start on a staging site. The ZIP tracks the current main branch.
 
 1. In Plugins → Add New → Upload Plugin, select the ZIP without unpacking it. Install and activate.
 2. As an editor or administrator, open Posts → Mhageer Publisher → Unscheduled. Start with the oldest article. Is the price, opening time or booking link still right?
@@ -20,6 +20,14 @@ Version 0.2.0 targets WordPress 6.3+ and PHP 7.4+. Start on a staging site. The 
 | Unscheduled | Posts last modified at least 180 days ago with no review date, oldest first |
 
 Image checks flag missing covers, reused covers within the current page, repeated inline images and empty or missing alt text. Decorative images can have empty alt text. Matching uses WordPress attachment IDs or exact inline URLs. Dynamic galleries and visually identical uploads with different IDs may be missed.
+
+## Changes in 0.2.2
+
+The review form validates submitted dates and uses plugin-specific field names. The dashboard and its styles now use the full plugin name. Existing review dates are preserved. If you bookmarked the old dashboard, open **Posts → Mhageer Publisher** and update your bookmark.
+
+## Run the checks
+
+From the repository root, run `php tests/check.php` with PHP 7.4 or newer. The checks cover dates, permissions, review queues, image warnings and the bundled WordPress Playground demo. They use a simulated WordPress environment. Test the plugin on a staging site before using it on a production site.
 
 ## Help shape the next version
 
